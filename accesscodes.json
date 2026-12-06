@@ -3,7 +3,7 @@
   "A7J": {
     "name": "Anshad",
     "limit": 2000,
-    "used": 453
+    "used": 449
   },
   "GS3": {
     "name": "Aakash",
@@ -72,6 +72,11 @@
   },
   "M9X": {
     "name": "Vishal",
+    "limit": 1000,
+    "used": 0
+  },
+  "R4B": {
+    "name": "Aditya",
     "limit": 1000,
     "used": 0
   }
