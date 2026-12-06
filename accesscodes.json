@@ -64,5 +64,10 @@
     "name": "Arvind kumar",
     "limit": 40,
     "used": 0
+  },
+  "A7K": {
+    "name": "Bhavneet",
+    "limit": 1000,
+    "used": 0
   }
 }
