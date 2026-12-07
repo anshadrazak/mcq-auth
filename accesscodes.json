@@ -3,7 +3,7 @@
   "A7J": {
     "name": "Anshad",
     "limit": 50,
-    "used": 28
+    "used": 0
   },
   "GS3": {
     "name": "Aakash",
@@ -28,51 +28,46 @@
   "Y9E": {
     "name": "Harshit",
     "limit": 50,
-    "used": 1
-  },
-  "F5H": {
-    "name": "Yash",
-    "limit": 40,
     "used": 0
   },
   "NB8": {
     "name": "Divyansh",
-    "limit": 40,
+    "limit": 35,
     "used": 0
   },
   "AK7": {
     "name": "Aditya Kumar",
-    "limit": 40,
+    "limit": 35,
     "used": 0
   },
   "V5R": {
     "name": "Vaibhav Raj",
-    "limit": 40,
+    "limit": 35,
     "used": 0
   },
   "X9P": {
     "name": "Hari",
-    "limit": 40,
+    "limit": 35,
     "used": 0
   },
   "4MZ": {
     "name": "SAI",
-    "limit": 40,
+    "limit": 35,
     "used": 0
   },
   "B2Q": {
     "name": "Sujay",
-    "limit": 40,
+    "limit": 35,
     "used": 0
   },
   "8RT": {
     "name": "SATYAM",
-    "limit": 40,
+    "limit": 35,
     "used": 0
   },
   "B5N": {
     "name": "Rishabh",
-    "limit": 40,
+    "limit": 35,
     "used": 0
   },
   "P6Y": {
@@ -82,7 +77,8 @@
   },
   "H8Y": {
     "name": "Dharini",
-    "limit": 40,
+    "limit": 35,
     "used": 0
   }
+  
 }
