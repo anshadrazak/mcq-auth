@@ -34,5 +34,10 @@
     "name": "Amisha",
     "limit": 40,
     "used": 0
+  },
+  "MN3": {
+    "name": "Jatin",
+    "limit": 40,
+    "used": 0
   }
 }
