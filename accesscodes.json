@@ -44,5 +44,10 @@
     "name": "Yash",
     "limit": 40,
     "used": 0
+  },
+  "NB8": {
+    "name": "Nabeel",
+    "limit": 40,
+    "used": 0
   }
 }
