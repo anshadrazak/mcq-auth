@@ -39,5 +39,15 @@
     "name": "Divyansh",
     "limit": 40,
     "used": 0
+  },
+  "AK7": {
+    "name": "Aditya Kumar",
+    "limit": 40,
+    "used": 0
+  },
+  "V5R": {
+    "name": "Vaibhav Raj",
+    "limit": 40,
+    "used": 0
   }
 }
