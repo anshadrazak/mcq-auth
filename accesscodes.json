@@ -1,6 +1,6 @@
 {
-  "GLOBAL_LIMIT": 100,
-  "A7J": {
+  "GLOBAL_LIMIT": 40,
+  "A7J": {https://github.com/anshadrazak/mcq-auth/edit/main/accesscodes.json
     "name": "Anshad",
     "limit": 50,
     "used": 28
@@ -28,7 +28,7 @@
   "Y9E": {
     "name": "Harshit",
     "limit": 50,
-    "used": 5
+    "used": 0
   },
   "F5H": {
     "name": "Yash",
