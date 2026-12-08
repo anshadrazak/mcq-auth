@@ -29,5 +29,10 @@
     "name": "Harshit",
     "limit": 50,
     "used": 0
+  },
+  "Q1D": {
+    "name": "Satyam",
+    "limit": 35,
+    "used": 0
   }
 }
