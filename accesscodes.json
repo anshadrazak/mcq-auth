@@ -34,5 +34,11 @@
     "name": "Satyam",
     "limit": 35,
     "used": 8
+  },
+  "W3Q": {
+    "name": "Altmas",
+    "limit": 35,
+    "used": 8
   }
+  
 }
