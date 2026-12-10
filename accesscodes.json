@@ -50,11 +50,6 @@
     "limit": 40,
     "used": 32
   },
-  "F55": {
-    "name": "Abhay Chauhan",
-    "limit": 35,
-    "used": 31
-  },
   "M2P": {
     "name": "Mahesh Yadav",
     "limit": 35,
@@ -69,10 +64,5 @@
     "name": "Kagula Jahnavi",
     "limit": 35,
     "used": 4
-  },
-  "N2V": {
-    "name": "LAKSHYA",
-    "limit": 35,
-    "used": 33
   }
 }
