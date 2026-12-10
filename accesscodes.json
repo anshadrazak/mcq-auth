@@ -64,5 +64,11 @@
     "name": "Kagula Jahnavi",
     "limit": 40,
     "used": 11
-  }
+  },
+  "FLP": {
+    "name": "Manas",
+    "limit": 35,
+    "used": 0
+  },
+  
 }
