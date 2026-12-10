@@ -1,8 +1,8 @@
 {
-  "GLOBAL_LIMIT": 100,
+  "GLOBAL_LIMIT": 40,
   "A7J": {
     "name": "Anshad",
-    "limit": 500,
+    "limit": 50,
     "used": 29
   },
   "H5Z": {
@@ -27,12 +27,12 @@
   },
   "1B4": {
     "name": "Ayush",
-    "limit": 50,
+    "limit": 35,
     "used": 0
   },
   "Y9E": {
     "name": "Harshit",
-    "limit": 50,
+    "limit": 35,
     "used": 0
   },
   "NVC": {
@@ -53,26 +53,31 @@
   "M2P": {
     "name": "Mahesh Yadav",
     "limit": 35,
-    "used": 22
-  },
-  "XQ7": {
-    "name": "Chetana Reddy",
-    "limit": 35,
-    "used": 22
-  },
-  "R8X": {
-    "name": "Kagula Jahnavi",
-    "limit": 40,
-    "used": 36
-  },
-  "FLP": {
-    "name": "Manas",
-    "limit": 35,
-    "used": 5
+    "used": 0
   },
   "P8U": {
     "name": "Vignesh",
     "limit": 35,
+    "used": 0
+  },
+  "H6U": {
+    "name": "Mahmudul Hasan",
+    "limit": 35,
+    "used": 0
+  },
+  "T8X": {
+    "name": "Chahat",
+    "limit": 35,
+    "used": 0
+  },
+  "S69": {
+    "name": "Soumya",
+    "limit": 35,
+    "used": 0
+  },
+  "HXY": {
+    "name": "Mandeep",
+    "limit": 40,
     "used": 0
   }
 }
