@@ -63,7 +63,7 @@
   "F69": {
     "name": "Divya",
     "limit": 35,
-    "used": 7
+    "used": 0
   },
   "Y9L": {
     "name": "Anu",
@@ -83,6 +83,11 @@
   "VJ4": {
     "name": "Kulbhan Singh",
     "limit": 6,
+    "used": 0
+  },
+  "DS9": {
+    "name": "Sidhant",
+    "limit": 35,
     "used": 0
   }
 }
