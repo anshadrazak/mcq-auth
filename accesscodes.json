@@ -2,8 +2,8 @@
   "GLOBAL_LIMIT": 500,
   "A7J": {
     "name": "Anshad",
-    "limit": 500,
-    "used": 153
+    "limit": 5000,
+    "used": 0
   },
   "GS3": {
     "name": "Aakash",
